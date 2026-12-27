@@ -18,7 +18,7 @@
 ## 🚀 Projects
 
 - 🌱 [Automatic Plant Irrigation System](https://github.com/shivampu1432/automatic-plant-irrigation-system) — Arduino UNO–based automated irrigation using a capacitive soil moisture sensor, relay module, and water pump
-- 🔢 [2-Bit Binary Multiplier](https://github.com/shivampu1432/2-bit-binary-multiplier) — Adder-based 2-bit binary multiplier designed and simulated in Cadence Virtuoso and Spectre
+- 🔢 [Analog Multiplier Using Operational Amplifier](https://github.com/shivampu1432/analog-multiplier-using-operational-amplifier) — Adder-based 2-bit binary multiplier designed and simulated in Cadence Virtuoso and Spectre
 
 ## 📫 Connect With Me
 
