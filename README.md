@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there, I'm Shivam! 👋
 
-<!--
-**shivampu1432/shivampu1432** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍🎓 About Me
 
-Here are some ideas to get you started:
+- 🎓 Third-year Electronics and Communication Engineering (ECE) student at **Dayananda Sagar College of Engineering (DSCE), Bengaluru**
+- 📊 CGPA: **8.0**
+- 🔭 Interested in **VLSI**, **Embedded Systems**, **IoT**, **electronics/hardware**, and **PCB design**
+- 🌱 Currently building my skills in digital design and embedded hardware
+- 📫 Open to **ECE internship opportunities** in VLSI, embedded systems, and electronics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- **Languages:** C, C++, Python, Verilog
+- **Embedded / Hardware:** Arduino
+- **VLSI / EDA Tools:** Cadence Virtuoso, Spectre
+- **Simulation / Computation:** MATLAB
+
+## 🚀 Projects
+
+- 🌱 [Automatic Plant Irrigation System](https://github.com/shivampu1432/automatic-plant-irrigation-system) — Arduino UNO–based automated irrigation using a capacitive soil moisture sensor, relay module, and water pump
+- 🔢 [2-Bit Binary Multiplier](https://github.com/shivampu1432/2-bit-binary-multiplier) — Adder-based 2-bit binary multiplier designed and simulated in Cadence Virtuoso and Spectre
+
+## 📫 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/shivampu1432)
+
+---
+
+⭐️ From [shivampu1432](https://github.com/shivampu1432)
