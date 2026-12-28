@@ -1,29 +1,16 @@
-# Hi there, I'm Shivam! 👋
+# Purushottam Kumar Mishra
 
-## 👨‍🎓 About Me
+I’m a third-year Electronics and Communication Engineering student at **Dayananda Sagar College of Engineering, Bengaluru** (Class of 2028, CGPA 8.0). I’m looking for a **paid internship** in embedded systems, VLSI or IoT. I’m also open to Python and software development roles.
 
-- 🎓 Third-year Electronics and Communication Engineering (ECE) student at **Dayananda Sagar College of Engineering (DSCE), Bengaluru**
-- 📊 CGPA: **8.0**
-- 🔭 Interested in **VLSI**, **Embedded Systems**, **IoT**, **electronics/hardware**, and **PCB design**
-- 🌱 Currently building my skills in digital design and embedded hardware
-- 📫 Open to **ECE internship opportunities** in VLSI, embedded systems, and electronics
+## Projects
 
-## 🛠️ Skills
-
-- **Languages:** C, C++, Python, Verilog
-- **Embedded / Hardware:** Arduino
-- **VLSI / EDA Tools:** Cadence Virtuoso, Spectre
-- **Simulation / Computation:** MATLAB
-
-## 🚀 Projects
-
-- 🌱 [Automatic Plant Irrigation System](https://github.com/shivampu1432/automatic-plant-irrigation-system) — Arduino UNO–based automated irrigation using a capacitive soil moisture sensor, relay module, and water pump
+- [Automatic Plant Irrigation System](https://github.com/shivampu1432/automatic-plant-irrigation-system) — An Arduino UNO controller uses separate pump start and stop thresholds to avoid rapid switching. It displays moisture and pump status on a 16×2 LCD and logs readings over serial.
 - 🔢 [Analog Multiplier Using Operational Amplifier](https://github.com/shivampu1432/analog-multiplier-using-operational-amplifier) — Adder-based 2-bit binary multiplier designed and simulated in Cadence Virtuoso and Spectre
 
-## 📫 Connect With Me
+## Tools and languages
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/shivampu1432)
+- **Programming and digital design:** C, C++, Python, Verilog
+- **Embedded systems:** Arduino, sensor interfacing, I²C
+- **Design and simulation:** Cadence Virtuoso, Spectre, MATLAB
 
----
-
-⭐️ From [shivampu1432](https://github.com/shivampu1432)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/purushottam-mishra-54aa93318)
