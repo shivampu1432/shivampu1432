@@ -13,4 +13,4 @@ I’m a third-year Electronics and Communication Engineering student at **Dayana
 - **Embedded systems:** Arduino, sensor interfacing, I²C
 - **Design and simulation:** Cadence Virtuoso, Spectre, MATLAB
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/purushottam-mishra-54aa93318)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/purushottam-kumar-mishra-54aa93318/)
