@@ -1,6 +1,6 @@
 # Purushottam Kumar Mishra
 
-I’m a third-year Electronics and Communication Engineering student at **Dayananda Sagar College of Engineering, Bengaluru** (Class of 2028, CGPA 8.0). I’m looking for a **paid internship** in embedded systems, VLSI or IoT. I’m also open to Python and software development roles.
+I’m a third-year Electronics and Communication Engineering student at **Dayananda Sagar College of Engineering, Bengaluru** (Class of 2028, CGPA 8.0). I’m looking for a **paid internship** in embedded systems, VLSI or IoT. I’m also open to software development roles.
 
 ## Projects
 
@@ -9,7 +9,7 @@ I’m a third-year Electronics and Communication Engineering student at **Dayana
 
 ## Tools and languages
 
-- **Programming and digital design:** C, C++, Python, Verilog
+- **Programming and digital design:** C, C++, Verilog
 - **Embedded systems:** Arduino, sensor interfacing, I²C
 - **Design and simulation:** Cadence Virtuoso, Spectre, MATLAB
 
