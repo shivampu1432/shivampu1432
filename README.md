@@ -5,7 +5,7 @@ I’m a third-year Electronics and Communication Engineering student at **Dayana
 ## Projects
 
 - [Automatic Plant Irrigation System](https://github.com/shivampu1432/automatic-plant-irrigation-system) — An Arduino UNO controller uses separate pump start and stop thresholds to avoid rapid switching. It displays moisture and pump status on a 16×2 LCD and logs readings over serial.
-- 🔢 [Analog Multiplier Using Operational Amplifier](https://github.com/shivampu1432/analog-multiplier-using-operational-amplifier) — Adder-based 2-bit binary multiplier designed and simulated in Cadence Virtuoso and Spectre
+- [Analog Multiplier Using Operational Amplifier](https://github.com/shivampu1432/analog-multiplier-using-operational-amplifier) — Quarter-square multiplier using LM741 op-amps, with LTspice XVII plots showing DC transfer, transient response and frequency doubling.
 
 ## Tools and languages
 
